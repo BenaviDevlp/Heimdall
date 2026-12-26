@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Automatización de ventas por WhatsApp con IA para PyMEs en Colombia. Santiago Benavidez Ramírez implementa agentes inteligentes conectados a tu inventario para ferreterías, pinturerías y e-commerce.">
+  <title>Santiago Benavidez | Automatización de ventas por WhatsApp con IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- ===================== NAV ===================== -->
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#inicio" aria-label="Santiago Benavidez, inicio">
+        <span class="brand-name">Santiago Benavidez</span>
+        <span class="brand-tag"><span class="status-dot" aria-hidden="true"></span>// Automatización IA · Colombia</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-mobile" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#solucion">Solución</a></li>
+          <li><a class="nav-link" href="#caso-pinturas-bulldog">Caso Pinturas Bulldog</a></li>
+          <li><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="nav-link" href="#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="#agendar" data-open-modal="cita">Agendar cita virtual</a>
+      </div>
+    </div>
+    <div class="nav-mobile" id="nav-mobile">
+      <ul class="nav-links">
+        <li><a class="nav-link" href="#solucion" data-mobile-link>Solución</a></li>
+        <li><a class="nav-link" href="#caso-pinturas-bulldog" data-mobile-link>Caso Pinturas Bulldog</a></li>
+        <li><a class="nav-link" href="#sobre-mi" data-mobile-link>Sobre mí</a></li>
+        <li><a class="nav-link" href="#preguntas" data-mobile-link>Preguntas frecuentes</a></li>
+      </ul>
+      <div class="nav-cta-wrap">
+        <a class="btn btn-primary nav-cta" href="#agendar" data-open-modal="cita" data-mobile-link>Agendar cita virtual</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <main id="inicio">
+    <section class="hero" aria-label="Introducción">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="hero-eyebrow">Automatización con IA para PyMEs en Colombia · Ferreterías, Pinturerías y E-commerce</p>
+          <h1>Automatiza tus ventas por WhatsApp 24/7 y elimina costos innecesarios en tu negocio</h1>
+          <p class="hero-sub">Implemento agentes de Inteligencia Artificial conectados en tiempo real a tu inventario. Responden texto, notas de voz y fotos de productos con 100% de precisión, cierran consultas en el chat y filtran automáticamente a tus clientes de alto valor.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#agendar" data-open-modal="cita">Agendar cita virtual gratuita <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary" href="#caso-pinturas-bulldog">Ver caso de éxito: Pinturas Bulldog</a>
+          </div>
+          <div class="proof-bar" aria-label="Beneficios clave">
+            <div class="proof-item"><span class="mark" aria-hidden="true">[+]</span><span>Atención 24/7</span></div>
+            <div class="proof-item"><span class="mark" aria-hidden="true">[=]</span><span>Stock 100% preciso</span></div>
+            <div class="proof-item"><span class="mark" aria-hidden="true">[^]</span><span>Filtro automático de ventas VIP</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Ejemplo de conversación en WhatsApp">
+          <div class="chat-window">
+            <div class="chat-top">
+              <div class="chat-top-left">
+                <div class="chat-avatar" aria-hidden="true">SB</div>
+                <div>
+                  <div class="chat-name">Agente IA · Tu negocio</div>
+                  <div class="chat-status"><span class="dot" aria-hidden="true"></span>en línea · inventario conectado</div>
+                </div>
+              </div>
+              <div class="chat-time-top">hoy</div>
+            </div>
+            <div class="chat-body">
+              <div class="msg msg-in">
+                <span class="voice-label">Nota de voz</span>
+                <div class="voice" aria-label="Nota de voz de 0:14">
+                  <div class="voice-play" aria-hidden="true">
+                    <svg viewBox="0 0 10 12" xmlns="http://www.w3.org/2000/svg"><path d="M1 1l8 5-8 5z"/></svg>
+                  </div>
+                  <div class="voice-wave" aria-hidden="true">
+                    <span style="height:6px"></span><span style="height:12px"></span><span style="height:8px"></span><span style="height:18px"></span><span style="height:10px"></span><span style="height:22px"></span><span style="height:14px"></span><span style="height:20px"></span><span style="height:9px"></span><span style="height:16px"></span><span style="height:7px"></span><span style="height:19px"></span><span style="height:11px"></span><span style="height:15px"></span><span style="height:8px"></span><span style="height:13px"></span><span style="height:6px"></span><span style="height:10px"></span><span style="height:5px"></span>
+                  </div>
+                  <span class="voice-dur">0:14</span>
+                </div>
+                <div class="msg-meta"><span>11:18 p. m.</span></div>
+              </div>
+
+              <div class="msg msg-in">
+                <div class="msg-photo-tag">
+                  <svg viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="9.5" r="1"/><path d="M21 16l-5.2-5.2a1 1 0 00-1.42 0L5 20"/></svg>
+                  Foto del producto adjunta
+                </div>
+                <p>Buenas noches, ¿tienen vinilo tipo 1 blanco de 5 galones y rodillo antigota? Necesito 12 cuñetes para obra mañana.</p>
+                <div class="msg-meta"><span>11:18 p. m.</span></div>
+              </div>
+
+              <div class="msg msg-out ai-reply">
+                <span class="ai-label">respuesta automática · verificada con inventario</span>
+                <p>¡Buenas noches! Sí tenemos disponibilidad para entrega mañana:</p>
+                <ul class="reply-lines">
+                  <li>Vinilo tipo 1 blanco, 5 galones: <strong>12 disponibles</strong> · $189.000 c/u</li>
+                  <li>Rodillo antigota profesional: <strong>8 disponibles</strong> · $24.500 c/u</li>
+                </ul>
+                <p><strong>Total estimado (12 cuñetes): $2.268.000</strong>. Si quieres, te separo los 12 ahora y coordinamos despacho en la mañana. ¿A nombre de quién lo dejo?</p>
+                <div class="msg-meta"><span>11:18 p. m.</span><span class="ticks" aria-label="leído">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="system-notice" role="note" aria-label="Notificación del sistema">
+            <span class="notice-kicker">sistema · acción automática</span>
+            <p class="notice-main">Exportado a Excel<br><span class="hi">Prioridad: ALTA</span> · Cliente de Alto Valor</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROBLEMA ===================== -->
+    <section class="problem section" id="problema">
+      <div class="wrap">
+        <div class="problem-layout">
+          <div class="problem-intro reveal">
+            <p class="section-label">El problema real</p>
+            <h2>Tu WhatsApp debería ser tu mejor canal de ventas, no un cuello de botella</h2>
+            <p class="problem-lead">Cuando el volumen crece, responder manualmente cada consulta se vuelve lento, caro y desordenado. Mientras tanto, el cliente que sí iba a comprar ya está escribiéndole a otro.</p>
+            <div class="problem-aside">
+              <span class="mono">contexto</span>
+              <p>Ferreterías, pinturerías y comercios reciben la misma pregunta decenas de veces al día. La diferencia está en quién responde primero y con el dato correcto.</p>
+            </div>
+          </div>
+
+          <div class="pain-list reveal">
+            <article class="pain-item">
+              <div class="pain-num mono">01</div>
+              <div class="pain-body">
+                <h3>Costos elevados en tareas repetitivas</h3>
+                <p>Pagas salarios para que tu equipo pase horas respondiendo precios, disponibilidad y fichas técnicas una y otra vez.</p>
+              </div>
+            </article>
+            <article class="pain-item">
+              <div class="pain-num mono">02</div>
+              <div class="pain-body">
+                <h3>Clientes perdidos por demoras</h3>
+                <p>Contratistas, maestros de obra y compradores online cotizan a cualquier hora. Si tardas en responder, compran en otro lado.</p>
+              </div>
+            </article>
+            <article class="pain-item">
+              <div class="pain-num mono">03</div>
+              <div class="pain-body">
+                <h3>Desorden con audios y fotos</h3>
+                <p>Muchos clientes no escriben; mandan notas de voz rápidas o fotos del producto que necesitan, y revisarlos manualmente consume tiempo valioso.</p>
+              </div>
+            </article>
+            <article class="pain-item">
+              <div class="pain-num mono">04</div>
+              <div class="pain-body">
+                <h3>Oportunidades grandes sin prioridad</h3>
+                <p>Un pedido mayorista o de alto costo queda enterrado entre decenas de chats de consultas pequeñas.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOLUCIÓN / BENTO ===================== -->
+    <section class="solution" id="solucion" aria-labelledby="solucion-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-label">La solución</p>
+          <h2 id="solucion-title">Un agente de IA diseñado específicamente para negocios de alto volumen de productos</h2>
+          <p>No es un chatbot genérico. Es un agente entrenado con tu catálogo, conectado a tu inventario y enfocado en responder bien, cerrar consultas y avisarte cuando llega una venta importante.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card span-7 card-feature reveal">
+            <div>
+              <div class="bento-icon accent" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+              </div>
+              <p class="card-kicker"><span class="k-dot"></span>capacidad principal</p>
+              <h3>Atención 24/7 en texto, audio e imagen</h3>
+              <p>Interpreta mensajes escritos, notas de voz y fotografías enviadas por WhatsApp para responder al instante todos los días del año. Tu negocio no depende de que alguien esté pendiente del celular.</p>
+            </div>
+            <div class="big-stat">
+              <span class="stat-value">24/7</span>
+              <span class="stat-label">respuesta en segundos<br>incluso fuera de horario</span>
+            </div>
+          </article>
+
+          <article class="bento-card span-5 reveal">
+            <div class="bento-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 12v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-7"/></svg>
+            </div>
+            <p class="card-kicker"><span class="k-dot"></span>datos reales</p>
+            <h3>Conexión directa a tu base de datos (100% preciso)</h3>
+            <p>Lee tu inventario en tiempo real para entregar referencias, precios y existencias sin inventar datos. Si no hay stock, lo dice. Si hay, cotiza.</p>
+          </article>
+
+          <article class="bento-card span-4 reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4v5h.582m14.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-13.357 2m13.357-2H15"/></svg>
+            </div>
+            <p class="card-kicker"><span class="k-dot"></span>sincronización</p>
+            <h3>Catálogo siempre actualizado</h3>
+            <p>Sincroniza automáticamente los cambios que realices en tus listas y documentos de productos en la nube.</p>
+          </article>
+
+          <article class="bento-card span-4 reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>
+            </div>
+            <p class="card-kicker"><span class="k-dot"></span>enfoque</p>
+            <h3>Enfoque blindado en tu nicho</h3>
+            <p>Entrenado exclusivamente en tu negocio (ferretería, pinturas o catálogo e-commerce); nunca se desvía hacia temas ajenos.</p>
+          </article>
+
+          <article class="bento-card span-4 reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-4 4v-4z"/></svg>
+            </div>
+            <p class="card-kicker"><span class="k-dot"></span>contexto</p>
+            <h3>Memoria inteligente y cierre en chat</h3>
+            <p>Recuerda el contexto completo de la conversación para asesorar al cliente y cerrar consultas directamente en WhatsApp.</p>
+          </article>
+
+</div>
+      </div>
+    </section>
+
+    <!-- ===================== RUBROS / TABS ===================== -->
+    <section class="rubros section" id="rubros" aria-labelledby="rubros-title">
+      <div class="wrap">
+        <div class="rubros-layout">
+          <div class="rubros-intro reveal">
+            <p class="section-label">Aplicado a tu rubro</p>
+            <h2 id="rubros-title">Así responde en el día a día de tu negocio</h2>
+            <p>El agente se adapta al tipo de catálogo, a la forma en que preguntan tus clientes y a lo que significa una venta valiosa en tu sector.</p>
+            <div class="tabs" role="tablist" aria-label="Selecciona un rubro">
+              <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-panel" id="tab-ferreterias" data-tab="ferreterias">Ferreterías</button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel" id="tab-pinturerias" data-tab="pinturerias" tabindex="-1">Pinturerías</button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel" id="tab-ecommerce" data-tab="ecommerce" tabindex="-1">Comercio Electrónico</button>
+            </div>
+          </div>
+
+          <div class="tab-panel reveal" role="tabpanel" id="tab-panel" aria-labelledby="tab-ferreterias" tabindex="0">
+            <div class="scenario">
+              <div class="scenario-top">
+                <span class="scenario-tag" id="scenario-tag">Ferretería · consulta por WhatsApp</span>
+                <span class="scenario-time mono" id="scenario-time">07:42 a. m.</span>
+              </div>
+              <div class="scenario-body">
+                <div class="scenario-msg client">
+                  <span class="scenario-who mono">cliente</span>
+                  <p id="scenario-client">"Buenos días, ¿manejan cemento gris por bulto y arena de pega? Necesito 30 bultos y 2 metros para una placa hoy."</p>
+                </div>
+                <div class="scenario-msg agent">
+                  <span class="scenario-who mono">agente ia</span>
+                  <p id="scenario-agent">"Buenos días. Sí tenemos disponible: cemento gris x 50 kg (42 bultos en stock) a $34.500 y arena de pega x m³ (disponible) a $88.000/m³. Para 30 bultos y 2 m³ el total estimado es $1.211.000. ¿Te lo separo y coordinamos entrega en obra?"</p>
+                </div>
+              </div>
+              <div class="scenario-footer">
+                <div class="scenario-outcome">
+                  <span class="outcome-label mono">qué pasó después</span>
+                  <p id="scenario-outcome">El pedido se registró en Excel como <strong>prioridad alta</strong> por volumen y se envió alerta al correo para confirmar despacho.</p>
+                </div>
+                <div class="scenario-pills" id="scenario-pills">
+                  <span class="pill pill-ok">stock verificado</span>
+                  <span class="pill pill-high">prioridad alta</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE MI + PUENTE ===================== -->
+    <section class="about section" id="sobre-mi" aria-labelledby="sobre-mi-title">
+      <div class="wrap">
+        <div class="about-layout">
+          <div class="about-photo-col reveal">
+            <div class="photo-frame">
+              <div class="photo-placeholder" aria-label="Espacio para foto profesional de Santiago Benavidez Ramírez">
+                <div class="photo-inner">
+                  <div class="photo-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  </div>
+                  <p class="photo-name">Santiago Benavidez Ramírez</p>
+                  <p class="photo-role mono">foto profesional</p>
+                </div>
+              </div>
+              <div class="photo-caption">
+                <span class="mono">Santiago Benavidez Ramírez</span>
+                <span class="photo-caption-line">Automatización IA · WhatsApp · Colombia</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <p class="section-label">Sobre mí</p>
+            <h2 id="sobre-mi-title">Santiago Benavidez Ramírez</h2>
+            <p class="about-subtitle">Tecnología práctica para impulsar la productividad de las PyMEs en Colombia</p>
+            <div class="about-text">
+              <p>Soy una persona apasionada por la Inteligencia Artificial, en aprendizaje continuo para mi desarrollo profesional y enfocada en llevar herramientas reales a las empresas.</p>
+              <p>Mi trabajo no se trata de mostrar tecnología complicada: se trata de que tu negocio responda más rápido, pierda menos ventas y atienda mejor a los clientes que sí están listos para comprar.</p>
+            </div>
+
+            <div class="credentials">
+              <div class="credential credential-single">
+                <span class="credential-label mono">enfoque</span>
+                <p class="credential-title">Enfoque Colombia</p>
+                <p class="credential-desc">Dedicado a ayudar a las PyMEs colombianas a ahorrar costos innecesarios y crecer de la mano de la IA en un mundo tecnológico en constante evolución.</p>
+              </div>
+            </div>
+
+            <blockquote class="about-quote">
+              <p>"Mi mayor motivación es ver cómo los dueños de PyMEs multiplican su productividad apoyándose en la Inteligencia Artificial. Agendar una cita virtual conmigo será la mejor oportunidad que puedas tomar para modernizar tu negocio. No lo digo yo, lo dicen los hechos. Mira un caso de éxito:"</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CASO DE ÉXITO ===================== -->
+    <section class="case section" id="caso-pinturas-bulldog" aria-labelledby="case-title">
+      <div class="wrap">
+        <div class="case-shell reveal">
+          <div class="case-top">
+            <div class="case-top-left">
+              <p class="case-kicker mono">CASO DE ÉXITO IMPLEMENTADO · SECTOR PINTURAS</p>
+              <h2 id="case-title">Pinturas Bulldog: atención 24/7, inventario preciso y filtro automático de ventas de alto valor</h2>
+            </div>
+            <div class="case-logo" aria-label="Espacio para logo de Pinturas Bulldog">
+              <div class="logo-box">
+                <span class="logo-mark" aria-hidden="true">PB</span>
+                <span class="logo-text">Pinturas<br>Bulldog</span>
+              </div>
+              <span class="logo-note mono">espacio para logo</span>
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <article class="case-block">
+              <p class="case-block-label mono">el reto</p>
+              <h3>Demasiadas consultas, poco tiempo para cerrar las ventas grandes</h3>
+              <p>Alto volumen diario de consultas en WhatsApp (mensajes, notas de voz y fotos de referencias) sobre pinturas, disponibilidad y precios, saturando al equipo y retrasando cotizaciones de alto valor o mensajes fuera de horario.</p>
+            </article>
+            <article class="case-block">
+              <p class="case-block-label mono">la solución</p>
+              <h3>Un agente entrenado en el catálogo real de Bulldog</h3>
+              <p>Implementación de un agente de IA entrenado exclusivamente en el catálogo de Pinturas Bulldog, conectado en tiempo real a su base de datos de inventario y documentos en la nube, capaz de responder consultas técnicas, mantener memoria de cada chat y cerrar atenciones automáticamente.</p>
+            </article>
+            <article class="case-block case-results">
+              <p class="case-block-label mono">los resultados</p>
+              <h3>Más velocidad, menos errores, mejor enfoque comercial</h3>
+              <ul class="result-list">
+                <li><span class="result-mark" aria-hidden="true">[+]</span><span>Atención inmediata 24/7 sin ampliar nómina.</span></li>
+                <li><span class="result-mark" aria-hidden="true">[=]</span><span>Cero errores de disponibilidad gracias a la lectura directa de inventario.</span></li>
+                <li><span class="result-mark" aria-hidden="true">[^]</span><span>Clasificación automática en Excel por <strong>nivel de prioridad</strong> y etiqueta de <strong>cliente de alto valor</strong>, con alertas al correo comercial para cerrar pedidos grandes al instante.</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="testimonial">
+            <div class="testimonial-quote">
+              <p class="testimonial-label mono">testimonio del dueño</p>
+              <blockquote>
+                <p>"Aquí va el testimonio del dueño de Pinturas Bulldog sobre el impacto del agente en la atención, la precisión del inventario y el cierre de ventas de alto valor."</p>
+              </blockquote>
+              <p class="testimonial-author">Nombre del dueño <span class="mono">· Pinturas Bulldog</span></p>
+            </div>
+            <div class="testimonial-cta">
+              <p class="mono" style="color:#9CA3AF; margin-bottom:10px;">¿tienes un negocio similar?</p>
+              <p style="color:#D7DDE5; font-size:0.95rem; line-height:1.7; margin-bottom:18px; max-width:320px;">Podemos revisar tu caso y ver qué parte de tu atención por WhatsApp conviene automatizar primero.</p>
+              <a class="btn btn-accent" href="#agendar" data-open-modal="cita">Agendar cita virtual</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESO + FAQ ===================== -->
+    <section class="process-faq section" id="proceso" aria-labelledby="proceso-title">
+      <div class="wrap process-faq-layout">
+        <div class="process-col reveal">
+          <p class="section-label">Implementación</p>
+          <div class="section-head" style="margin-bottom: 20px;">
+            <h2 id="proceso-title">Tres pasos para poner a trabajar tu WhatsApp</h2>
+            <p>Sin enredos técnicos para ti. Primero entendemos tu operación, luego conectamos el agente y finalmente lo dejamos funcionando con seguimiento.</p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step-num">01</div>
+              <div>
+                <h3>Cita virtual de diagnóstico</h3>
+                <p>Revisamos cómo atiendes hoy, qué vendes, qué preguntas se repiten y dónde se están escapando oportunidades.</p>
+              </div>
+            </article>
+            <article class="step">
+              <div class="step-num">02</div>
+              <div>
+                <h3>Entrenamiento del agente y conexión a tu inventario y Excel</h3>
+                <p>Configuramos el agente con tu catálogo, tus reglas comerciales y la conexión a inventario para que responda con datos reales y registre lo importante.</p>
+              </div>
+            </article>
+            <article class="step">
+              <div class="step-num">03</div>
+              <div>
+                <h3>Lanzamiento en tu WhatsApp y acompañamiento</h3>
+                <p>Lo activamos, probamos conversaciones reales y ajustamos respuestas para que atienda bien desde el primer día.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-col reveal" id="preguntas">
+          <p class="section-label">Preguntas frecuentes</p>
+          <h2>Lo que normalmente preguntan antes de agendar</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a-1" id="faq-q-1">
+                <span>¿Entiende notas de voz y fotos que envían mis clientes?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+                <div class="faq-a-inner">
+                  <p>Sí. El agente puede interpretar mensajes de texto, notas de voz y fotos de productos o referencias. Esto es clave en negocios donde el cliente no siempre escribe el nombre exacto del producto, sino que envía un audio rápido o una imagen de lo que necesita.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a-2" id="faq-q-2">
+                <span>¿Puede inventar precios o productos que no tengo en stock?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
+                <div class="faq-a-inner">
+                  <p>No. La idea es justamente evitar eso. El agente se conecta a tu inventario y a la información de tu negocio para responder con datos reales. Si un producto no está disponible o no existe en tu catálogo, lo indica con claridad en lugar de inventar una respuesta.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a-3" id="faq-q-3">
+                <span>¿Qué pasa si actualizo mi catálogo o cambian los precios?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
+                <div class="faq-a-inner">
+                  <p>El sistema se puede sincronizar con tus listas y documentos de productos en la nube. Cuando actualizas precios, referencias o disponibilidad, el agente trabaja con esa información actualizada para no responder con datos viejos.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false" aria-controls="faq-a-4" id="faq-q-4">
+                <span>¿Cómo sé cuándo un cliente quiere hacer una compra grande o de alto costo?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
+                <div class="faq-a-inner">
+                  <p>El agente clasifica las conversaciones y registra la información en una hoja de cálculo. Cuando detecta una solicitud de alto valor o una compra con prioridad, la marca y puede enviarte una alerta por correo para que tu equipo actúe rápido y cierre la venta.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL + FORM ===================== -->
+    <section class="final-cta" id="agendar" aria-labelledby="final-cta-title">
+      <div class="wrap final-cta-layout">
+        <div class="final-cta-copy reveal">
+          <p class="section-label">Siguiente paso</p>
+          <h2 id="final-cta-title">Lleva tu PyME al siguiente nivel con Inteligencia Artificial</h2>
+          <p class="final-cta-lead">Conversemos en una cita virtual breve y veamos cómo aplicar un sistema como el de Pinturas Bulldog en tu ferretería, pinturería o tienda online.</p>
+          <div class="final-cta-actions">
+            <a class="btn btn-accent" href="#form-cita" id="btn-open-modal-cta">Agendar cita virtual con Santiago</a>
+            <a class="btn btn-outline-light" id="btn-whatsapp-direct" href="https://wa.me/573000000000?text=Hola%20Santiago%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20automatizaci%C3%B3n%20de%20ventas%20por%20WhatsApp%20con%20IA%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">Escribir directo por WhatsApp</a>
+          </div>
+          <div class="final-points">
+            <div class="final-point"><span class="mark" aria-hidden="true">[1]</span><span>Cita breve para entender tu operación y tu volumen de consultas.</span></div>
+            <div class="final-point"><span class="mark" aria-hidden="true">[2]</span><span>Revisión de qué preguntas, cotizaciones y pedidos conviene automatizar primero.</span></div>
+            <div class="final-point"><span class="mark" aria-hidden="true">[3]</span><span>Propuesta clara, enfocada en ahorro de tiempo y más ventas atendidas.</span></div>
+          </div>
+        </div>
+
+        <div class="form-card reveal" id="form-card-main">
+          <h3>Agenda tu cita virtual</h3>
+          <p>Déjame tus datos y te contacto para coordinar una cita virtual corta. Sin compromiso.</p>
+          <form id="cita-form" novalidate>
+            <div class="form-grid">
+              <div class="field" data-field="nombre">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required aria-describedby="err-nombre">
+                <span class="error-msg" id="err-nombre" aria-live="polite"></span>
+              </div>
+              <div class="field" data-field="empresa">
+                <label for="empresa">Nombre de la empresa</label>
+                <input type="text" id="empresa" name="empresa" autocomplete="organization" placeholder="Tu negocio" required aria-describedby="err-empresa">
+                <span class="error-msg" id="err-empresa" aria-live="polite"></span>
+              </div>
+              <div class="field" data-field="rubro">
+                <label for="rubro">Rubro</label>
+                <select id="rubro" name="rubro" required aria-describedby="err-rubro">
+                  <option value="">Selecciona un rubro</option>
+                  <option value="Ferretería">Ferretería</option>
+                  <option value="Pinturería">Pinturería</option>
+                  <option value="E-commerce">E-commerce</option>
+                  <option value="Otro">Otro</option>
+                </select>
+                <span class="error-msg" id="err-rubro" aria-live="polite"></span>
+              </div>
+              <div class="field" data-field="whatsapp">
+                <label for="whatsapp">WhatsApp</label>
+                <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="Ej: 300 123 4567" required aria-describedby="err-whatsapp">
+                <span class="error-msg" id="err-whatsapp" aria-live="polite"></span>
+              </div>
+              <div class="field full form-submit">
+                <button type="submit" class="btn btn-primary">Agendar cita virtual con Santiago <span class="arrow" aria-hidden="true">→</span></button>
+                <p class="form-note">Al enviar, se abrirá WhatsApp con tu mensaje listo para coordinar la cita. También puedes escribir directo si lo prefieres.</p>
+              </div>
+            </div>
+            <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name" style="font-family:var(--font-display); font-weight:700;">Santiago Benavidez Ramírez</span>
+          <p>Automatización con IA y Chatbots para WhatsApp — Colombia. Tecnología práctica para que las PyMEs atiendan mejor, pierdan menos ventas y crezcan con orden.</p>
+        </div>
+        <div class="footer-contact">
+          <span class="footer-label">contacto</span>
+          <a id="footer-whatsapp" href="https://wa.me/573000000000?text=Hola%20Santiago%2C%20quiero%20agendar%20una%20cita%20virtual." target="_blank" rel="noopener noreferrer">WhatsApp: escribir a Santiago</a>
+          <a href="mailto:santiago.benavidez@email.com" id="footer-email">santiago.benavidez@email.com</a>
+          <a href="#inicio">Volver al inicio</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Santiago Benavidez Ramírez. Colombia.</span>
+        <span class="mono" style="font-size:0.65rem; color:#6B7280;">// Automatización IA · Colombia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL CITA ===================== -->
+  <div class="modal" id="modal-cita" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar ventana">&times;</button>
+      <div class="form-card">
+        <p class="section-label" style="margin-bottom:14px;">Cita virtual</p>
+        <h3 id="modal-title">Agenda una cita virtual con Santiago</h3>
+        <p>Cuéntame lo básico de tu negocio y coordinamos una conversación corta para revisar cómo automatizar tu WhatsApp.</p>
+        <form id="cita-form-modal" novalidate>
+          <div class="form-grid">
+            <div class="field" data-field="nombre_m">
+              <label for="nombre_m">Nombre</label>
+              <input type="text" id="nombre_m" name="nombre_m" autocomplete="name" placeholder="Tu nombre" required aria-describedby="err-nombre_m">
+              <span class="error-msg" id="err-nombre_m" aria-live="polite"></span>
+            </div>
+            <div class="field" data-field="empresa_m">
+              <label for="empresa_m">Nombre de la empresa</label>
+              <input type="text" id="empresa_m" name="empresa_m" autocomplete="organization" placeholder="Tu negocio" required aria-describedby="err-empresa_m">
+              <span class="error-msg" id="err-empresa_m" aria-live="polite"></span>
+            </div>
+            <div class="field" data-field="rubro_m">
+              <label for="rubro_m">Rubro</label>
+              <select id="rubro_m" name="rubro_m" required aria-describedby="err-rubro_m">
+                <option value="">Selecciona un rubro</option>
+                <option value="Ferretería">Ferretería</option>
+                <option value="Pinturería">Pinturería</option>
+                <option value="E-commerce">E-commerce</option>
+                <option value="Otro">Otro</option>
+              </select>
+              <span class="error-msg" id="err-rubro_m" aria-live="polite"></span>
+            </div>
+            <div class="field" data-field="whatsapp_m">
+              <label for="whatsapp_m">WhatsApp</label>
+              <input type="tel" id="whatsapp_m" name="whatsapp_m" autocomplete="tel" inputmode="tel" placeholder="Ej: 300 123 4567" required aria-describedby="err-whatsapp_m">
+              <span class="error-msg" id="err-whatsapp_m" aria-live="polite"></span>
+            </div>
+            <div class="field full form-submit">
+              <button type="submit" class="btn btn-primary">Agendar cita virtual con Santiago <span class="arrow" aria-hidden="true">→</span></button>
+              <p class="form-note">Al enviar, se abrirá WhatsApp con tu mensaje listo para coordinar la cita.</p>
+            </div>
+          </div>
+          <div class="form-feedback" id="form-feedback-modal" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
